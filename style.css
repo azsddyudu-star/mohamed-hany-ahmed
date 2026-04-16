@@ -1,0 +1,398 @@
+/* ===========================
+   General Reset & Base Styles
+   =========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #f5f5f0;
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===========================
+   Header
+   =========================== */
+
+header {
+    background-color: #3a6186;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 6px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 0.95rem;
+    color: #c9d9ea;
+}
+
+/* ===========================
+   Navigation Bar
+   =========================== */
+
+nav {
+    background-color: #2c4f6e;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 14px 22px;
+    color: #e0ecf7;
+    font-size: 0.95rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: #3a6186;
+    color: #ffffff;
+}
+
+nav ul li a.active {
+    background-color: #3a6186;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* ===========================
+   Main Content
+   =========================== */
+
+main {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* ===========================
+   Home - Welcome Section
+   =========================== */
+
+.welcome-section {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 28px;
+    margin-bottom: 30px;
+}
+
+.welcome-section h2 {
+    font-size: 1.6rem;
+    color: #3a6186;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #555;
+    font-size: 0.97rem;
+}
+
+/* ===========================
+   Home - Cards Section
+   =========================== */
+
+.cards-section {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 220px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 24px 20px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #3a6186;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+/* ===========================
+   Button
+   =========================== */
+
+.btn {
+    display: inline-block;
+    background-color: #3a6186;
+    color: #ffffff;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #2c4f6e;
+}
+
+.btn-reset {
+    background-color: #888888;
+    margin-left: 10px;
+}
+
+.btn-reset:hover {
+    background-color: #666666;
+}
+
+/* ===========================
+   Page Section (courses, add, contact)
+   =========================== */
+
+.page-section {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 30px;
+}
+
+.page-section h2 {
+    font-size: 1.5rem;
+    color: #3a6186;
+    margin-bottom: 8px;
+}
+
+.page-section > p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+/* ===========================
+   Courses Table
+   =========================== */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+table thead {
+    background-color: #3a6186;
+    color: #ffffff;
+}
+
+table thead th {
+    padding: 12px 14px;
+    text-align: left;
+    font-weight: bold;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f0f5fa;
+}
+
+table tbody tr:hover {
+    background-color: #dce9f5;
+}
+
+table tbody td {
+    padding: 11px 14px;
+    color: #444;
+}
+
+.total-hours {
+    margin-top: 18px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* ===========================
+   Form Styles
+   =========================== */
+
+.form-container {
+    max-width: 560px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.93rem;
+    color: #444;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.93rem;
+    color: #333;
+    background-color: #fdfdfd;
+    font-family: Georgia, serif;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #3a6186;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* ===========================
+   Contact Page
+   =========================== */
+
+.contact-layout {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 220px;
+}
+
+.contact-info h3 {
+    color: #3a6186;
+    margin-bottom: 14px;
+    font-size: 1.1rem;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.92rem;
+    color: #555;
+}
+
+.contact-list li:last-child {
+    border-bottom: none;
+}
+
+.contact-form-box {
+    flex: 1;
+    min-width: 260px;
+}
+
+.contact-form-box h3 {
+    color: #3a6186;
+    margin-bottom: 14px;
+    font-size: 1.1rem;
+}
+
+/* ===========================
+   Footer
+   =========================== */
+
+footer {
+    background-color: #2c4f6e;
+    color: #c9d9ea;
+    text-align: center;
+    padding: 18px 20px;
+    margin-top: 40px;
+    font-size: 0.88rem;
+}
+
+/* ===========================
+   Responsive (Mobile)
+   =========================== */
+
+@media (max-width: 640px) {
+
+    header h1 {
+        font-size: 1.4rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li a {
+        padding: 12px 16px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .cards-section {
+        flex-direction: column;
+    }
+
+    .card {
+        min-width: 100%;
+    }
+
+    .contact-layout {
+        flex-direction: column;
+    }
+
+    .page-section {
+        padding: 20px 16px;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    table thead th,
+    table tbody td {
+        padding: 9px 10px;
+    }
+}
